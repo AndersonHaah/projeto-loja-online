@@ -55,7 +55,7 @@ A aplicação estará disponível em `http://localhost:5173/` (ou na porta que o
 
 ### Preview do Projeto
 
-https://i.imgur.com/Mzm3fVu.gif
+![Capitura de tela do meu projeto](https://i.imgur.com/Mzm3fVu.gif)
 
 ---
 
