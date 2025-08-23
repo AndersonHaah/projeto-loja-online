@@ -1,0 +1,53 @@
+.header {
+    display: grid;
+    justify-content: space-evenly;
+    align-items: center;
+    grid-template-columns: auto auto;
+    gap: 20px;
+
+    width: 100%;
+    height: 55px;
+    background-color: var(--cor-principal);
+    overflow: hidden;
+}
+
+.logo-name {
+    align-self: center;
+    display: grid;
+    margin-left: 10px;    
+}
+
+
+.logo-name p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-size: 1.3em;
+    color: var(--cor-secundaria);
+    line-height: 1em;
+
+}
+
+.form {
+    width: 70vw;
+    overflow-x: hidden;
+    display: flex;
+    gap: 10px;
+}
+
+#search-category {
+    width: 90%;
+    height: 23px;
+    border: none;
+    
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 0.8em;
+
+    padding-left: 10px;
+    border-radius: 10px;
+    outline: none;
+}
+
+.icon-search img {
+    width: 25px;
+}

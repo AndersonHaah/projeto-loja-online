@@ -1,0 +1,60 @@
+/* 
+                FONTES
+
+  font-family: "Raleway", sans-serif;
+  font-family: "Josefin Sans", sans-serif;
+  font-family: "Playfair Display", serif;
+  font-family: "Poppins", sans-serif;
+
+*/
+
+:root {
+  /* Cores principais */
+  --cor-principal: #128C7E;
+  --cor-secundaria: #F5F7FA;
+  --cor-destaque: #34A853;
+  --cor-destaque-hover: #298E44;
+
+  /* Cores neutras */
+  --cor-fundo: #FFFFFF;
+  --cor-fundo-secundaria: #F0F2F5;
+  --cor-separador: #E0E0E0;
+  --cor-secao-fundo: #E6EBF0;
+  --cor-texto: #333333;
+}
+
+
+body {
+  background-color: #FFF;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+::-webkit-scrollbar {
+  width: 8px; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: #128c7e88;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #34a85393;
+}
+
+::selection {
+  background-color: #34a85393;
+  color: #ffffff;
+}

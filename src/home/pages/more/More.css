@@ -1,0 +1,161 @@
+.more-container {
+    width: 100%;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: var(--cor-secundaria);
+}
+
+.more-header {
+    display: grid;
+    grid-template-rows: 65px 65px auto;
+    height: 47%;
+    background-color: var(--cor-principal);
+    align-items: center;
+    padding: 5px;
+}
+
+.promo {
+    display: grid;
+    align-items: center;
+    text-align: center;
+
+    background-color: var(--cor-destaque);
+    height: 80%;
+    width: 85%;
+
+    border-radius: 10px;
+    justify-self: center;
+    border: 1px solid #b8b8b8;
+    box-shadow: 1px 0px 5px #b8b8b8;
+
+    cursor: pointer;
+    transition: transform 0.5s ease;
+
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 1em;
+    color: var(--cor-secundaria);
+}
+
+.link-promo {
+    text-decoration: none;
+}
+
+.promo:hover {
+    background-color: var(--cor-destaque-hover);
+    transform: scale(1.1);
+}
+
+.more-img {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+    height: 60px;
+    padding: 15px;
+}
+
+.more-img p {
+    align-self: center;
+
+}
+
+.more-img img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.more-header-section {
+    align-self: end;
+    justify-self: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    height: 90%;
+    width: 95%;
+    margin-bottom: 16px;
+
+    border-radius: 15px;
+    background-color: var(--cor-fundo-secundaria);
+    color: var(--cor-principal);
+
+}
+
+.more-header-section p {
+    padding: 10px;
+}
+
+.more-header-section a {
+    padding: 6px;
+    text-decoration: none;
+    color: var(--cor-destaque);
+
+    margin-top: 5px;
+}
+
+.cents {
+    font-size: 0.6em;
+}
+
+.cedula {
+    font-size: 0.6em;
+    font-weight: 600;
+}
+
+.more-options {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.more-options img {
+    width: 30px;
+
+}
+
+.more-options button {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 10px;
+
+    width: 100%;
+    border: none;
+    background: var(--cor-secundaria);
+
+    padding: 20px;
+    border-bottom: 1px solid var(--cor-principal);
+    cursor: pointer;
+
+    transition: background-color 0.2s ease-in;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 0.8em;
+
+
+}
+
+.more-options button:hover {
+    background-color: #c1c1c2;
+}
+
+.more-options a {
+    text-decoration: none;
+
+}
+
+@media (max-width: 720px) {
+    .more-container {
+        display: grid;;
+    }
+
+    .more-header {
+        height: 100%;
+    }
+    
+}
